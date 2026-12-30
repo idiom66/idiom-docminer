@@ -1,0 +1,74 @@
+{
+  "format": "idiom-docminer",
+  "version": 1,
+  "title": "ai_notes",
+  "source": {
+    "filename": "ai_notes.docx",
+    "format": "docx",
+    "sha256": "b80a179bf16ee90367ab76970bddec89f5c7b101e8c0b86841a920c101e6b06b",
+    "bytes": 37641
+  },
+  "stats": {
+    "characters": 430,
+    "blocks": 17,
+    "headings": 5,
+    "tables": 1,
+    "sections": 4,
+    "chunks": 5,
+    "source_pages": null,
+    "max_chars": 180
+  },
+  "warnings": [],
+  "chunks": [
+    {
+      "id": "chunk-0001",
+      "index": 0,
+      "section": "一、人工智能的基本概念",
+      "section_level": 1,
+      "pages": [],
+      "text": "人工智能研究如何让机器完成通常需要人类智能才能完成的任务，例如感知、推理、学习和决策。",
+      "char_count": 43,
+      "content_sha256": "de2fa5b22aa466efd3064e335951bfa4529982d38bfec1a515b01ab4e921afc1"
+    },
+    {
+      "id": "chunk-0002",
+      "index": 1,
+      "section": "1.1 搜索与问题求解",
+      "section_level": 2,
+      "pages": [],
+      "text": "搜索算法把问题看成从初始状态到目标状态的一条路径。经典方法包括广度优先、深度优先和 A* 搜索。\n\n状态：描述当前的局面\n\n动作：从一个状态转移到另一个状态\n\n目标测试：判断是否已经到达目标\n\n问题形式化\n\n选择合适的搜索策略\n\n记录路径并回溯答案",
+      "char_count": 124,
+      "content_sha256": "97cfc66eeb8adbc7510e29efa3fae59b9e9a7c77082f1c24a0eb626307a6e06d"
+    },
+    {
+      "id": "chunk-0003",
+      "index": 2,
+      "section": "1.1 搜索与问题求解",
+      "section_level": 2,
+      "pages": [],
+      "text": "| 搜索方法 | 特点 | 典型场景 |\n| --- | --- | --- |\n| 广度优先搜索 | 逐层扩展，能找到最短步数解 | 状态空间较小 |\n| 深度优先搜索 | 一条路走到底再回溯 | 内存受限 |",
+      "char_count": 106,
+      "content_sha256": "3dd2f495d5a73d32c698655fc17a403bcd255cf4d07a59ee0aa56dd3420be3c2"
+    },
+    {
+      "id": "chunk-0004",
+      "index": 3,
+      "section": "1.2 机器学习",
+      "section_level": 2,
+      "pages": [],
+      "text": "机器学习让程序从数据中总结规律。根据是否有标签，可以分为监督学习、无监督学习和强化学习。\n\n训练集用于拟合模型，验证集用于调参，测试集只用于最后评估泛化能力。",
+      "char_count": 79,
+      "content_sha256": "decf8e614b206d0334be05fec99b46f89e52c5d59e02c585efd2a346c2735388"
+    },
+    {
+      "id": "chunk-0005",
+      "index": 4,
+      "section": "二、复习建议",
+      "section_level": 1,
+      "pages": [],
+      "text": "先把基本概念讲清楚，再配合例题练习。复习时重点比较不同搜索策略的时间、空间和适用条件。",
+      "char_count": 43,
+      "content_sha256": "ef0eca8486757407dc4c9b46dee7ee77aa10b987bf5689ef279dd82bcfb6c34d"
+    }
+  ]
+}

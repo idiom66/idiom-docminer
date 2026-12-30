@@ -1,0 +1,54 @@
+{
+  "format": "idiom-docminer",
+  "version": 1,
+  "title": "rag_learning",
+  "source": {
+    "filename": "rag_learning.md",
+    "format": "markdown",
+    "sha256": "dfebc6dec8a7412b01463ae84efdc4661b46d44ad228a6cf3e32392c43dfa7b2",
+    "bytes": 497
+  },
+  "stats": {
+    "characters": 203,
+    "blocks": 10,
+    "headings": 3,
+    "tables": 0,
+    "sections": 3,
+    "chunks": 3,
+    "source_pages": null,
+    "max_chars": 180
+  },
+  "warnings": [],
+  "chunks": [
+    {
+      "id": "chunk-0001",
+      "index": 0,
+      "section": "RAG 学习笔记",
+      "section_level": 1,
+      "pages": [],
+      "text": "检索增强生成（RAG）先从资料库中找出相关片段，再交给大模型回答，可以减少凭空编造。",
+      "char_count": 42,
+      "content_sha256": "65ece482b98e5632f68f72031f329fab7ad355255fa3f3d7536c0d3518f4b397"
+    },
+    {
+      "id": "chunk-0002",
+      "index": 1,
+      "section": "基本流程",
+      "section_level": 2,
+      "pages": [],
+      "text": "文档解析与文本切分\n\n生成向量并建立索引\n\n根据问题检索、重排上下文\n\n把上下文和问题一起交给大模型",
+      "char_count": 50,
+      "content_sha256": "57fb5a83d5a7f25dbfaa66da30a33ea9578fa8d38c5de758d71a1b0528704f36"
+    },
+    {
+      "id": "chunk-0003",
+      "index": 2,
+      "section": "分块示例",
+      "section_level": 2,
+      "pages": [],
+      "text": "分块要尽量保留完整段落和标题信息，并记录来源与页码。\n\n```python\nchunks = [chunk for chunk in chunks if chunk['text'].strip()]\n```",
+      "char_count": 103,
+      "content_sha256": "3a7e4a601803e7eea1cc87ee82bc9eb1763ed7e645564f6655316fe4f952bc58"
+    }
+  ]
+}

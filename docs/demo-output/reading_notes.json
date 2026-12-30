@@ -1,0 +1,34 @@
+{
+  "format": "idiom-docminer",
+  "version": 1,
+  "title": "reading_notes",
+  "source": {
+    "filename": "reading_notes.txt",
+    "format": "txt",
+    "sha256": "3753366ce57626445def3960989b216ed9effb9a865f82e992117d3ed4c251e1",
+    "bytes": 223
+  },
+  "stats": {
+    "characters": 71,
+    "blocks": 3,
+    "headings": 0,
+    "tables": 0,
+    "sections": 1,
+    "chunks": 1,
+    "source_pages": null,
+    "max_chars": 180
+  },
+  "warnings": [],
+  "chunks": [
+    {
+      "id": "chunk-0001",
+      "index": 0,
+      "section": "reading_notes",
+      "section_level": 0,
+      "pages": [],
+      "text": "读书摘录\n\n好的工具应该让人专注于真正重要的事情，而不是花时间学习复杂的操作。\n\n把大任务拆成小步骤，每一步都留下可以检查的结果，这样更容易发现问题。",
+      "char_count": 75,
+      "content_sha256": "9e0fdce8cc929f2223c143a6cdfbe962fca6e5c19ec83fb226586b74fd1df074"
+    }
+  ]
+}

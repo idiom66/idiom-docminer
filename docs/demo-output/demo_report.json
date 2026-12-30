@@ -1,0 +1,48 @@
+{
+  "format": "idiom-docminer",
+  "version": 1,
+  "title": "demo_report",
+  "source": {
+    "filename": "demo_report.pdf",
+    "format": "pdf",
+    "sha256": "3d23d8a39cb41b68c24175e125d207cf1266dbc81cd93c25a6057b676346bc9b",
+    "bytes": 2266
+  },
+  "stats": {
+    "characters": 309,
+    "blocks": 2,
+    "headings": 0,
+    "tables": 0,
+    "sections": 1,
+    "chunks": 2,
+    "source_pages": 2,
+    "max_chars": 180
+  },
+  "warnings": [],
+  "chunks": [
+    {
+      "id": "chunk-0001",
+      "index": 0,
+      "section": "demo_report",
+      "section_level": 0,
+      "pages": [
+        1
+      ],
+      "text": "A Short Field Report on Local Tools Local-first tools keep working without a network connection. A small utility can still save time every day. Demo report - page 1 of 2",
+      "char_count": 169,
+      "content_sha256": "452f0eb21a705991ef37353b572d615db64c4f6d0194ca90501577059eb75b0b"
+    },
+    {
+      "id": "chunk-0002",
+      "index": 1,
+      "section": "demo_report",
+      "section_level": 0,
+      "pages": [
+        2
+      ],
+      "text": "Clear input and output formats make a tool easier to compose. Good error messages are part of the user experience. Demo report - page 2 of 2",
+      "char_count": 140,
+      "content_sha256": "2be3c60515e31f991a07651bba746a68fff11a8ad4c8441f84f6e4cc06343bd4"
+    }
+  ]
+}
